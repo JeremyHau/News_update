@@ -1,6 +1,33 @@
 [
   {
-    "id": -4520095565748752650,
+    "id": 96665527440786075,
+    "title": "Why I can't sell you a €1 email inbox",
+    "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-11-29T18:35:02",
+    "saved": false
+  },
+  {
+    "id": 4850257355390656328,
+    "title": "If you want failover to work well, use it often",
+    "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-11-29T17:02:54",
+    "saved": false
+  },
+  {
+    "id": 6753214009675302681,
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-11-29T10:46:31",
+    "saved": false
+  },
+  {
+    "id": -8930820622859255238,
     "title": "Iran reportedly used Starlink in military operations against U.S.",
     "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
     "source": "TechCrunch",
@@ -9,7 +36,7 @@
     "saved": false
   },
   {
-    "id": 3927247416394442005,
+    "id": 8768087107311514152,
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "source": "TechCrunch",
@@ -18,16 +45,7 @@
     "saved": false
   },
   {
-    "id": 7089365077751347570,
-    "title": "Gmail \"Send as\" ends January 2027",
-    "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-11-28T20:07:37",
-    "saved": false
-  },
-  {
-    "id": -1783682180891414193,
+    "id": 1999340217177878741,
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "source": "TechCrunch",
@@ -36,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -246209055257561607,
+    "id": 1486153405322914818,
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "source": "TechCrunch",
@@ -45,25 +63,16 @@
     "saved": false
   },
   {
-    "id": 2919432387103176628,
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "id": -2706222051125141683,
+    "title": "Study explains why radiation-triggered failures occur in electronics",
+    "link": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-11-28T11:57:04",
+    "date": "2026-11-26T05:14:09",
     "saved": false
   },
   {
-    "id": 6330259026777156211,
-    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-    "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-11-26T21:08:12",
-    "saved": false
-  },
-  {
-    "id": 5719592917800546153,
+    "id": -7254791963031617152,
     "title": "FCC approves SpaceX plan to put AI data centers in space",
     "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
     "source": "TechCrunch",
@@ -72,57 +81,12 @@
     "saved": false
   },
   {
-    "id": 4696025690941842851,
+    "id": 1813058544945471809,
     "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
     "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-11-25T20:03:27",
-    "saved": false
-  },
-  {
-    "id": 5072019622384583403,
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-25T19:44:24",
-    "saved": false
-  },
-  {
-    "id": -8001781265200075672,
-    "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-    "link": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-25T18:49:52",
-    "saved": false
-  },
-  {
-    "id": -3583219827218048532,
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-25T18:11:46",
-    "saved": false
-  },
-  {
-    "id": -7759122046045924092,
-    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-25T17:35:58",
-    "saved": false
-  },
-  {
-    "id": 1516730815122455796,
-    "title": "Optimizing Rustc's next trait solver",
-    "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-11-25T13:23:58",
     "saved": false
   }
 ]

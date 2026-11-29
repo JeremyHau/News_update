@@ -1,15 +1,33 @@
 [
   {
-    "id": 5223475788304378241,
-    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-    "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-11-28T17:53:02",
+    "id": -4520095565748752650,
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-11-28T22:28:01",
     "saved": false
   },
   {
-    "id": 116385041051373918,
+    "id": 3927247416394442005,
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-11-28T20:45:00",
+    "saved": false
+  },
+  {
+    "id": 7089365077751347570,
+    "title": "Gmail \"Send as\" ends January 2027",
+    "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-11-28T20:07:37",
+    "saved": false
+  },
+  {
+    "id": -1783682180891414193,
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "source": "TechCrunch",
@@ -18,16 +36,7 @@
     "saved": false
   },
   {
-    "id": -7483349713879878534,
-    "title": "The Last Thing They Said",
-    "link": "https://socialhome.network/content/31594834",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-11-28T16:20:35",
-    "saved": false
-  },
-  {
-    "id": 7159963645372319524,
+    "id": -246209055257561607,
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "source": "TechCrunch",
@@ -36,7 +45,7 @@
     "saved": false
   },
   {
-    "id": 2367635784825319886,
+    "id": 2919432387103176628,
     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
     "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
     "source": "Hacker News",
@@ -45,7 +54,16 @@
     "saved": false
   },
   {
-    "id": 3423767121358812730,
+    "id": 6330259026777156211,
+    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+    "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-11-26T21:08:12",
+    "saved": false
+  },
+  {
+    "id": 5719592917800546153,
     "title": "FCC approves SpaceX plan to put AI data centers in space",
     "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
     "source": "TechCrunch",
@@ -54,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -8098187877796903260,
+    "id": 4696025690941842851,
     "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
     "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
     "source": "TechCrunch",
@@ -63,7 +81,7 @@
     "saved": false
   },
   {
-    "id": -6386436351065285488,
+    "id": 5072019622384583403,
     "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
     "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
     "source": "TechCrunch",
@@ -72,7 +90,7 @@
     "saved": false
   },
   {
-    "id": -1753880849043093693,
+    "id": -8001781265200075672,
     "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
     "link": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
     "source": "TechCrunch",
@@ -81,7 +99,7 @@
     "saved": false
   },
   {
-    "id": -5625310582803450917,
+    "id": -3583219827218048532,
     "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
     "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
     "source": "TechCrunch",
@@ -90,12 +108,21 @@
     "saved": false
   },
   {
-    "id": -916438124778924874,
+    "id": -7759122046045924092,
     "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
     "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-11-25T17:35:58",
+    "saved": false
+  },
+  {
+    "id": 1516730815122455796,
+    "title": "Optimizing Rustc's next trait solver",
+    "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-11-25T13:23:58",
     "saved": false
   }
 ]

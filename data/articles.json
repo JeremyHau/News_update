@@ -1,137 +1,92 @@
 [
   {
-    "id": -8175486604766641006,
-    "title": "Best Buy will officially sell physical media in stores again",
-    "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+    "id": -52684245579163622,
+    "title": "Repository Is Maintained by the New Official Heretic Community",
+    "link": "https://github.com/Vinay-Umrethe/heretic",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-11-30T22:58:26",
+    "date": "2026-12-02T02:30:49",
     "saved": false
   },
   {
-    "id": 273625156527764994,
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-30T21:17:40",
-    "saved": false
-  },
-  {
-    "id": -8290404346154235256,
-    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-30T20:09:28",
-    "saved": false
-  },
-  {
-    "id": -4471844650285987399,
-    "title": "CrowdGPT – A Collaboratively Trained AI",
-    "link": "https://www.crowdgpt.net/",
+    "id": 3008171944089017286,
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-11-30T19:48:01",
+    "date": "2026-12-02T01:56:11",
     "saved": false
   },
   {
-    "id": -860152243361543504,
-    "title": "People must remain in control of the future",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "id": -5081988788027576968,
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-01T21:21:29",
+    "saved": false
+  },
+  {
+    "id": -4638700328758419861,
+    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+    "link": "https://caveman.so/news/introducing-caveling-2-mini",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-11-30T18:49:06",
+    "date": "2026-12-01T21:20:01",
     "saved": false
   },
   {
-    "id": 496774326003594833,
-    "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-    "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+    "id": 501662883617332828,
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-11-30T17:28:24",
+    "date": "2026-12-01T20:16:23",
     "saved": false
   },
   {
-    "id": -8963035245792277178,
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "id": -1570317327156456943,
+    "title": "AI data startup Eon raises $250M at $7B valuation",
+    "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-11-30T17:00:00",
+    "date": "2026-12-01T19:38:52",
     "saved": false
   },
   {
-    "id": -4333684370325361378,
-    "title": "Google backtracks on controversial AI training policy",
-    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "id": -4102318509194148484,
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-11-30T16:44:41",
+    "date": "2026-12-01T18:59:25",
     "saved": false
   },
   {
-    "id": -3014421981884842749,
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-30T15:59:45",
-    "saved": false
-  },
-  {
-    "id": -5319090029612860369,
-    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-30T15:45:19",
-    "saved": false
-  },
-  {
-    "id": 4958854808457116352,
-    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-    "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-30T15:05:53",
-    "saved": false
-  },
-  {
-    "id": 2458714039467289920,
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-30T14:23:06",
-    "saved": false
-  },
-  {
-    "id": -8879808914202177099,
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-11-30T13:47:50",
-    "saved": false
-  },
-  {
-    "id": 8833996742555686080,
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-    "link": "https://weights-as-code.pages.dev/",
+    "id": -3936292578576761186,
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-11-30T13:00:19",
+    "date": "2026-12-01T18:05:55",
     "saved": false
   },
   {
-    "id": 3977345020773799845,
-    "title": "Rail Cube in Prolog",
-    "link": "https://chen.cat/prolog/railcube/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-11-29T10:33:13",
+    "id": -212684150421339181,
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-01T17:15:52",
+    "saved": false
+  },
+  {
+    "id": -5233218339344062903,
+    "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+    "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-01T15:18:24",
     "saved": false
   }
 ]

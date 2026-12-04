@@ -1,110 +1,119 @@
 [
   {
-    "id": 7071170942956918842,
-    "title": "Anatomy of an AI Kill Chain",
-    "link": "https://ai-killchain.airwars.org",
+    "id": -7673375251306710501,
+    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-04T08:50:43",
+    "saved": false
+  },
+  {
+    "id": -6874783288986946050,
+    "title": "Intellectual Debt After Generative AI",
+    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-03T08:18:38",
+    "date": "2026-12-04T07:24:44",
     "saved": false
   },
   {
-    "id": 4463541109354737271,
-    "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-    "link": "https://jiga.io/about-us/",
+    "id": -831632142027351772,
+    "title": "Plain Text Accounting",
+    "link": "https://plaintextaccounting.org/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-03T07:00:05",
+    "date": "2026-12-04T04:29:23",
     "saved": false
   },
   {
-    "id": 4064131373873571512,
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-03T02:10:36",
-    "saved": false
-  },
-  {
-    "id": 2962815024804754490,
-    "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-    "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-03T01:44:59",
-    "saved": false
-  },
-  {
-    "id": -4180852167078499204,
-    "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-    "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-02T22:44:41",
-    "saved": false
-  },
-  {
-    "id": -5898907584077393587,
-    "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-    "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-02T21:42:03",
-    "saved": false
-  },
-  {
-    "id": 2920407902893084673,
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "id": 8024226237237951705,
+    "title": "I quit big tech to build with AI",
+    "link": "https://drawsolve.com/blog/building-with-ai",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-02T21:26:00",
+    "date": "2026-12-04T00:55:48",
     "saved": false
   },
   {
-    "id": 2277846280191346220,
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "id": -7597251948000587305,
+    "title": "T. Rowe Price raises $880M for late-stage startups",
+    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-02T20:46:53",
+    "date": "2026-12-04T00:38:56",
     "saved": false
   },
   {
-    "id": -448467948145956559,
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "id": -735819770728213305,
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-02T19:29:16",
+    "date": "2026-12-03T23:49:46",
     "saved": false
   },
   {
-    "id": 3016348457172156272,
-    "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-    "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+    "id": -1602708486343439513,
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-02T19:08:06",
+    "date": "2026-12-03T19:59:55",
     "saved": false
   },
   {
-    "id": 4390960894964814427,
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "id": -2690393300501649103,
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-02T17:02:00",
+    "date": "2026-12-03T19:52:11",
     "saved": false
   },
   {
-    "id": -6890426517176836357,
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "id": 1969552328360848798,
+    "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+    "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-02T16:00:00",
+    "date": "2026-12-03T19:02:41",
+    "saved": false
+  },
+  {
+    "id": -1529995489128694287,
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "link": "https://tailscale.com/blog/pqc-key-exchange",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-03T18:29:02",
+    "saved": false
+  },
+  {
+    "id": -5145750920124705593,
+    "title": "Rex is now available to everyone",
+    "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-03T17:20:53",
+    "saved": false
+  },
+  {
+    "id": -7521260784996652879,
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-03T16:40:08",
+    "saved": false
+  },
+  {
+    "id": -3829822930869995833,
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-03T16:27:49",
     "saved": false
   }
 ]

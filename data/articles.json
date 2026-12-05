@@ -1,42 +1,60 @@
 [
   {
-    "id": -6392829012814663045,
-    "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-    "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-05T03:53:54",
+    "id": -4839246295170432025,
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-05T18:51:03",
     "saved": false
   },
   {
-    "id": -6772075007319127114,
-    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "id": -2180616556276651284,
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-05T01:56:13",
+    "date": "2026-12-05T17:22:31",
     "saved": false
   },
   {
-    "id": 6448357121757272318,
-    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-    "link": "https://andonlabs.com/evals/mmm-bench",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-05T01:02:50",
+    "id": 7235534727561634846,
+    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+    "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-05T16:15:00",
     "saved": false
   },
   {
-    "id": -4581949652771693689,
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "link": "https://echo.ls/dots-cwc/",
+    "id": -4847583038854547859,
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "link": "https://mistral.ai/products/vibe/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-05T00:32:42",
+    "date": "2026-12-05T15:38:36",
     "saved": false
   },
   {
-    "id": -2132525418536411048,
+    "id": 7020658705197349375,
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-05T14:23:49",
+    "saved": false
+  },
+  {
+    "id": -4813317124393253065,
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "link": "https://github.com/openai/mcpfs",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-05T13:06:08",
+    "saved": false
+  },
+  {
+    "id": 3054878875236532627,
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "source": "TechCrunch",
@@ -45,16 +63,7 @@
     "saved": false
   },
   {
-    "id": 520577288956100576,
-    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-04T22:01:24",
-    "saved": false
-  },
-  {
-    "id": -2643053371775135180,
+    "id": 2515215557776660950,
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "source": "TechCrunch",
@@ -63,25 +72,7 @@
     "saved": false
   },
   {
-    "id": 4319801433603686333,
-    "title": "Claude still falls for old jailbreak exploits",
-    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-04T18:03:19",
-    "saved": false
-  },
-  {
-    "id": 9009176341447868041,
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "link": "https://an.dywa.ng/ecc.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-04T16:00:11",
-    "saved": false
-  },
-  {
-    "id": -8584030057247751496,
+    "id": 1643565962553152945,
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "source": "TechCrunch",
@@ -90,7 +81,7 @@
     "saved": false
   },
   {
-    "id": -4649714368113824695,
+    "id": -8413396107736105097,
     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
     "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
     "source": "TechCrunch",
@@ -99,16 +90,7 @@
     "saved": false
   },
   {
-    "id": -3512902173182346188,
-    "title": "Intellectual Debt After Generative AI",
-    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-04T07:24:44",
-    "saved": false
-  },
-  {
-    "id": -3560424169470023068,
+    "id": -3351888893973149712,
     "title": "T. Rowe Price raises $880M for late-stage startups",
     "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
     "source": "TechCrunch",
@@ -117,7 +99,7 @@
     "saved": false
   },
   {
-    "id": -5073365063943606569,
+    "id": 1265961673521187867,
     "title": "Inference startup Baseten raises $3B at $30B valuation",
     "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
     "source": "TechCrunch",

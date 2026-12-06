@@ -1,6 +1,51 @@
 [
   {
-    "id": -4839246295170432025,
+    "id": -171761404037723108,
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-06T04:03:56",
+    "saved": false
+  },
+  {
+    "id": -582242632439715326,
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-06T02:30:00",
+    "saved": false
+  },
+  {
+    "id": -848238519100077499,
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-06T02:14:12",
+    "saved": false
+  },
+  {
+    "id": 3492130863658174378,
+    "title": "The bitter lesson for agent memory",
+    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-06T00:06:28",
+    "saved": false
+  },
+  {
+    "id": -5689162062975765321,
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-05T20:22:40",
+    "saved": false
+  },
+  {
+    "id": -7078419531034723548,
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
     "source": "TechCrunch",
@@ -9,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -2180616556276651284,
+    "id": 8291704828430815914,
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "link": "https://www.anthropic.com/news/joint-statement-cryptography",
     "source": "Hacker News",
@@ -18,7 +63,7 @@
     "saved": false
   },
   {
-    "id": 7235534727561634846,
+    "id": -6938037800600181845,
     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
     "source": "TechCrunch",
@@ -27,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -4847583038854547859,
+    "id": -7549993265315466320,
     "title": "Mistral Vibe: The coding agent for chonky codebases",
     "link": "https://mistral.ai/products/vibe/",
     "source": "Hacker News",
@@ -36,25 +81,7 @@
     "saved": false
   },
   {
-    "id": 7020658705197349375,
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-05T14:23:49",
-    "saved": false
-  },
-  {
-    "id": -4813317124393253065,
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "link": "https://github.com/openai/mcpfs",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-05T13:06:08",
-    "saved": false
-  },
-  {
-    "id": 3054878875236532627,
+    "id": 4203969954595025300,
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "source": "TechCrunch",
@@ -63,7 +90,7 @@
     "saved": false
   },
   {
-    "id": 2515215557776660950,
+    "id": 1916508727563569389,
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "source": "TechCrunch",
@@ -72,7 +99,7 @@
     "saved": false
   },
   {
-    "id": 1643565962553152945,
+    "id": -3919176947504347987,
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "source": "TechCrunch",
@@ -81,7 +108,7 @@
     "saved": false
   },
   {
-    "id": -8413396107736105097,
+    "id": 6917701715224546225,
     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
     "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
     "source": "TechCrunch",
@@ -90,21 +117,12 @@
     "saved": false
   },
   {
-    "id": -3351888893973149712,
+    "id": -1866451883067843284,
     "title": "T. Rowe Price raises $880M for late-stage startups",
     "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-04T00:38:56",
-    "saved": false
-  },
-  {
-    "id": 1265961673521187867,
-    "title": "Inference startup Baseten raises $3B at $30B valuation",
-    "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-03T23:49:46",
     "saved": false
   }
 ]

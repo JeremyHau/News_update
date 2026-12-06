@@ -1,6 +1,42 @@
 [
   {
-    "id": -171761404037723108,
+    "id": -416241671188963394,
+    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-06T17:05:00",
+    "saved": false
+  },
+  {
+    "id": 9117823925010434845,
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-06T16:32:36",
+    "saved": false
+  },
+  {
+    "id": 1431963802640239321,
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-06T14:46:23",
+    "saved": false
+  },
+  {
+    "id": 4923789640824963667,
+    "title": "LLM UI Smells and How to Avoid Them",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-06T13:36:11",
+    "saved": false
+  },
+  {
+    "id": 6382306020860646664,
     "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
     "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
     "source": "Hacker News",
@@ -9,34 +45,7 @@
     "saved": false
   },
   {
-    "id": -582242632439715326,
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-06T02:30:00",
-    "saved": false
-  },
-  {
-    "id": -848238519100077499,
-    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-    "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-06T02:14:12",
-    "saved": false
-  },
-  {
-    "id": 3492130863658174378,
-    "title": "The bitter lesson for agent memory",
-    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-06T00:06:28",
-    "saved": false
-  },
-  {
-    "id": -5689162062975765321,
+    "id": -6910503148732813281,
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "source": "TechCrunch",
@@ -45,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -7078419531034723548,
+    "id": -7873968245847093515,
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
     "source": "TechCrunch",
@@ -54,16 +63,7 @@
     "saved": false
   },
   {
-    "id": 8291704828430815914,
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-05T17:22:31",
-    "saved": false
-  },
-  {
-    "id": -6938037800600181845,
+    "id": 6275447214676657293,
     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
     "source": "TechCrunch",
@@ -72,16 +72,7 @@
     "saved": false
   },
   {
-    "id": -7549993265315466320,
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "link": "https://mistral.ai/products/vibe/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-05T15:38:36",
-    "saved": false
-  },
-  {
-    "id": 4203969954595025300,
+    "id": -2004939980707882282,
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "source": "TechCrunch",
@@ -90,7 +81,7 @@
     "saved": false
   },
   {
-    "id": 1916508727563569389,
+    "id": -9220287132225294893,
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "source": "TechCrunch",
@@ -99,7 +90,7 @@
     "saved": false
   },
   {
-    "id": -3919176947504347987,
+    "id": 2675057906342122529,
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "source": "TechCrunch",
@@ -108,21 +99,12 @@
     "saved": false
   },
   {
-    "id": 6917701715224546225,
+    "id": -3014615648552938741,
     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
     "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-04T08:50:43",
-    "saved": false
-  },
-  {
-    "id": -1866451883067843284,
-    "title": "T. Rowe Price raises $880M for late-stage startups",
-    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-04T00:38:56",
     "saved": false
   }
 ]

@@ -1,110 +1,137 @@
 [
   {
-    "id": -737500393821835277,
-    "title": "AI circular financing, mapped: is there an AI bubble?",
-    "link": "https://ai-circular-economy.com/",
+    "id": -8348412258511183382,
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T20:32:13",
+    "saved": false
+  },
+  {
+    "id": -4602174150890132692,
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-08T00:08:07",
+    "date": "2026-12-08T19:57:30",
     "saved": false
   },
   {
-    "id": 1983765985359289175,
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "id": 4527823279853966178,
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-07T23:21:34",
+    "date": "2026-12-08T18:04:02",
     "saved": false
   },
   {
-    "id": -4561142468931852642,
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "id": -3451231157233629364,
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-07T21:23:35",
+    "date": "2026-12-08T18:00:00",
     "saved": false
   },
   {
-    "id": 5475580698802472432,
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-07T20:00:00",
-    "saved": false
-  },
-  {
-    "id": 4414422029575643199,
-    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-07T19:56:22",
-    "saved": false
-  },
-  {
-    "id": 1774943629932955179,
-    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-07T18:39:09",
-    "saved": false
-  },
-  {
-    "id": 8961174136245202635,
-    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-07T18:37:57",
-    "saved": false
-  },
-  {
-    "id": 3601319653447090318,
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-07T15:47:33",
-    "saved": false
-  },
-  {
-    "id": -4429339253391149262,
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "link": "https://news.ycombinator.com/item?id=50796504",
+    "id": 8548245392771781230,
+    "title": "State of AI, 2026",
+    "link": "https://openrouter.ai/state-of-ai/2026",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-07T15:39:06",
+    "date": "2026-12-08T17:00:16",
     "saved": false
   },
   {
-    "id": 8581004555177360725,
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "id": -4866652500002518619,
+    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+    "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-07T13:00:00",
+    "date": "2026-12-08T16:41:00",
     "saved": false
   },
   {
-    "id": 5375959287610153508,
-    "title": "Critical Vulnerability Chain in TeamViewer Clients",
-    "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "id": -3356526612777776525,
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T16:00:00",
+    "saved": false
+  },
+  {
+    "id": 8967254533146999887,
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T16:00:00",
+    "saved": false
+  },
+  {
+    "id": -6725507732805541834,
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T15:41:08",
+    "saved": false
+  },
+  {
+    "id": 4212898390993363142,
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T15:01:22",
+    "saved": false
+  },
+  {
+    "id": -4864676489246781897,
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T14:00:00",
+    "saved": false
+  },
+  {
+    "id": -7209562960593119639,
+    "title": "Local LLM development is here?",
+    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-07T11:35:17",
+    "date": "2026-12-08T11:43:29",
     "saved": false
   },
   {
-    "id": 3628257440698022332,
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "id": 7872302867987622340,
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-06T21:42:49",
+    "date": "2026-12-08T11:00:00",
+    "saved": false
+  },
+  {
+    "id": 4286424154459472228,
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-07T23:34:06",
+    "saved": false
+  },
+  {
+    "id": 7548048350229448407,
+    "title": "Repair vs. Replace",
+    "link": "https://kaverennedy.substack.com/p/repair-vs-replace",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-04T13:00:07",
     "saved": false
   }
 ]

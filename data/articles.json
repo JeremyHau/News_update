@@ -1,110 +1,110 @@
 [
   {
-    "id": -7114491247780534305,
-    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-    "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "id": -737500393821835277,
+    "title": "AI circular financing, mapped: is there an AI bubble?",
+    "link": "https://ai-circular-economy.com/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-07T03:19:31",
+    "date": "2026-12-08T00:08:07",
     "saved": false
   },
   {
-    "id": -4794028329954752120,
-    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-    "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-07T03:10:45",
+    "id": 1983765985359289175,
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T23:21:34",
     "saved": false
   },
   {
-    "id": -7742998562313501682,
+    "id": -4561142468931852642,
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T21:23:35",
+    "saved": false
+  },
+  {
+    "id": 5475580698802472432,
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T20:00:00",
+    "saved": false
+  },
+  {
+    "id": 4414422029575643199,
+    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T19:56:22",
+    "saved": false
+  },
+  {
+    "id": 1774943629932955179,
+    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T18:39:09",
+    "saved": false
+  },
+  {
+    "id": 8961174136245202635,
+    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T18:37:57",
+    "saved": false
+  },
+  {
+    "id": 3601319653447090318,
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T15:47:33",
+    "saved": false
+  },
+  {
+    "id": -4429339253391149262,
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-07T15:39:06",
+    "saved": false
+  },
+  {
+    "id": 8581004555177360725,
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-07T13:00:00",
+    "saved": false
+  },
+  {
+    "id": 5375959287610153508,
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-07T11:35:17",
+    "saved": false
+  },
+  {
+    "id": 3628257440698022332,
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-06T21:42:49",
-    "saved": false
-  },
-  {
-    "id": -3326265962263719624,
-    "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-06T20:29:13",
-    "saved": false
-  },
-  {
-    "id": -6064639178161126607,
-    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-    "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-06T17:05:00",
-    "saved": false
-  },
-  {
-    "id": -8751799924832678994,
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-06T16:32:36",
-    "saved": false
-  },
-  {
-    "id": -8415404528850140225,
-    "title": "LLM UI smells and how to avoid them",
-    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-06T13:36:11",
-    "saved": false
-  },
-  {
-    "id": -8885410944700961117,
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-05T20:22:40",
-    "saved": false
-  },
-  {
-    "id": -2196781749828578329,
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-05T18:51:03",
-    "saved": false
-  },
-  {
-    "id": 3402428354363276584,
-    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-    "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-05T16:15:00",
-    "saved": false
-  },
-  {
-    "id": 8268873936072922814,
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-05T00:14:47",
-    "saved": false
-  },
-  {
-    "id": 8710557742805470611,
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-04T21:02:42",
     "saved": false
   }
 ]

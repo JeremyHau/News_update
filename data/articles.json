@@ -1,6 +1,42 @@
 [
   {
-    "id": -8348412258511183382,
+    "id": -2044406859604602935,
+    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+    "link": "https://daemonless.io/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-09T04:05:02",
+    "saved": false
+  },
+  {
+    "id": -8784837034735571338,
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T23:06:51",
+    "saved": false
+  },
+  {
+    "id": 3091411436751423006,
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-08T22:54:27",
+    "saved": false
+  },
+  {
+    "id": -6140165523401732803,
+    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-08T20:39:37",
+    "saved": false
+  },
+  {
+    "id": -8590776842952099539,
     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
     "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
     "source": "TechCrunch",
@@ -9,7 +45,7 @@
     "saved": false
   },
   {
-    "id": -4602174150890132692,
+    "id": -6792103259384060061,
     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
     "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "source": "Hacker News",
@@ -18,7 +54,16 @@
     "saved": false
   },
   {
-    "id": 4527823279853966178,
+    "id": -5541216612836120310,
+    "title": "I am curious about the anti-AI motivations",
+    "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-08T18:25:27",
+    "saved": false
+  },
+  {
+    "id": 1137673990882281741,
     "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
     "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
     "source": "TechCrunch",
@@ -27,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -3451231157233629364,
+    "id": 3449138697472033860,
     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
     "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
     "source": "TechCrunch",
@@ -36,7 +81,7 @@
     "saved": false
   },
   {
-    "id": 8548245392771781230,
+    "id": -3124045029585041724,
     "title": "State of AI, 2026",
     "link": "https://openrouter.ai/state-of-ai/2026",
     "source": "Hacker News",
@@ -45,7 +90,7 @@
     "saved": false
   },
   {
-    "id": -4866652500002518619,
+    "id": -6570859028158169815,
     "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
     "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
     "source": "TechCrunch",
@@ -54,7 +99,7 @@
     "saved": false
   },
   {
-    "id": -3356526612777776525,
+    "id": 731118837985152290,
     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
     "source": "TechCrunch",
@@ -63,7 +108,7 @@
     "saved": false
   },
   {
-    "id": 8967254533146999887,
+    "id": -1089019469844984801,
     "title": "Nori launches an AI agent to help families manage their everyday lives",
     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
     "source": "TechCrunch",
@@ -72,8 +117,8 @@
     "saved": false
   },
   {
-    "id": -6725507732805541834,
-    "title": "Roblox brings its AI game creation tool Build to the US",
+    "id": -1863143864414361663,
+    "title": "Roblox brings its AI game-creation tool Build to the US",
     "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
     "source": "TechCrunch",
     "category": "tech",
@@ -81,7 +126,7 @@
     "saved": false
   },
   {
-    "id": 4212898390993363142,
+    "id": -8947487037877894914,
     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
     "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
     "source": "TechCrunch",
@@ -90,48 +135,12 @@
     "saved": false
   },
   {
-    "id": -4864676489246781897,
-    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T14:00:00",
-    "saved": false
-  },
-  {
-    "id": -7209562960593119639,
+    "id": -2675791720701213229,
     "title": "Local LLM development is here?",
     "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
     "source": "Hacker News",
     "category": "ai",
     "date": "2026-12-08T11:43:29",
-    "saved": false
-  },
-  {
-    "id": 7872302867987622340,
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T11:00:00",
-    "saved": false
-  },
-  {
-    "id": 4286424154459472228,
-    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-    "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-07T23:34:06",
-    "saved": false
-  },
-  {
-    "id": 7548048350229448407,
-    "title": "Repair vs. Replace",
-    "link": "https://kaverennedy.substack.com/p/repair-vs-replace",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-04T13:00:07",
     "saved": false
   }
 ]

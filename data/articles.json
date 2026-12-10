@@ -1,146 +1,128 @@
 [
   {
-    "id": -2044406859604602935,
-    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "link": "https://daemonless.io/",
+    "id": 6624033280468756147,
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-09T04:05:02",
+    "date": "2026-12-10T00:10:33",
     "saved": false
   },
   {
-    "id": -8784837034735571338,
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "id": -7308966966839630096,
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-08T23:06:51",
+    "date": "2026-12-09T22:19:32",
     "saved": false
   },
   {
-    "id": 3091411436751423006,
-    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "id": -1156995790839720188,
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-08T22:54:27",
+    "date": "2026-12-09T21:17:22",
     "saved": false
   },
   {
-    "id": -6140165523401732803,
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "id": -7877441162433013409,
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-08T20:39:37",
+    "date": "2026-12-09T21:16:45",
     "saved": false
   },
   {
-    "id": -8590776842952099539,
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "id": -7328277465704301353,
+    "title": "AI’s Jevons paradox may be losing steam",
+    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
     "source": "TechCrunch",
     "category": "tech",
-    "date": "2026-12-08T20:32:13",
+    "date": "2026-12-09T20:04:30",
     "saved": false
   },
   {
-    "id": -6792103259384060061,
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "id": -7634246095787685016,
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T19:11:23",
+    "saved": false
+  },
+  {
+    "id": 333214356502849693,
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T17:50:19",
+    "saved": false
+  },
+  {
+    "id": 4251901114771813012,
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T17:47:47",
+    "saved": false
+  },
+  {
+    "id": 2465257227411153100,
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T17:00:00",
+    "saved": false
+  },
+  {
+    "id": 4029372567837666962,
+    "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+    "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T16:44:28",
+    "saved": false
+  },
+  {
+    "id": 6475726987098447056,
+    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+    "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T16:33:45",
+    "saved": false
+  },
+  {
+    "id": -1266677512552881929,
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T16:30:00",
+    "saved": false
+  },
+  {
+    "id": -5606290572068493657,
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-09T15:25:26",
+    "saved": false
+  },
+  {
+    "id": -7143659142279134961,
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "link": "https://weightspacelabs.ai/theta/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-08T19:57:30",
-    "saved": false
-  },
-  {
-    "id": -5541216612836120310,
-    "title": "I am curious about the anti-AI motivations",
-    "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-08T18:25:27",
-    "saved": false
-  },
-  {
-    "id": 1137673990882281741,
-    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-    "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T18:04:02",
-    "saved": false
-  },
-  {
-    "id": 3449138697472033860,
-    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T18:00:00",
-    "saved": false
-  },
-  {
-    "id": -3124045029585041724,
-    "title": "State of AI, 2026",
-    "link": "https://openrouter.ai/state-of-ai/2026",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-08T17:00:16",
-    "saved": false
-  },
-  {
-    "id": -6570859028158169815,
-    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-    "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T16:41:00",
-    "saved": false
-  },
-  {
-    "id": 731118837985152290,
-    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T16:00:00",
-    "saved": false
-  },
-  {
-    "id": -1089019469844984801,
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T16:00:00",
-    "saved": false
-  },
-  {
-    "id": -1863143864414361663,
-    "title": "Roblox brings its AI game-creation tool Build to the US",
-    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T15:41:08",
-    "saved": false
-  },
-  {
-    "id": -8947487037877894914,
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-08T15:01:22",
-    "saved": false
-  },
-  {
-    "id": -2675791720701213229,
-    "title": "Local LLM development is here?",
-    "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-08T11:43:29",
+    "date": "2026-12-09T14:59:58",
     "saved": false
   }
 ]

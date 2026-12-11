@@ -1,128 +1,137 @@
 [
   {
-    "id": 6624033280468756147,
-    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "id": -5800338786727861376,
+    "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-10T00:10:33",
+    "date": "2026-12-11T02:39:54",
     "saved": false
   },
   {
-    "id": -7308966966839630096,
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T22:19:32",
-    "saved": false
-  },
-  {
-    "id": -1156995790839720188,
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T21:17:22",
-    "saved": false
-  },
-  {
-    "id": -7877441162433013409,
-    "title": "After Oakland installed classroom air purifiers, kids missed less school",
-    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "id": -7379469064316229131,
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-09T21:16:45",
+    "date": "2026-12-11T01:42:06",
     "saved": false
   },
   {
-    "id": -7328277465704301353,
-    "title": "AI’s Jevons paradox may be losing steam",
-    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T20:04:30",
-    "saved": false
-  },
-  {
-    "id": -7634246095787685016,
-    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-    "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T19:11:23",
-    "saved": false
-  },
-  {
-    "id": 333214356502849693,
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T17:50:19",
-    "saved": false
-  },
-  {
-    "id": 4251901114771813012,
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T17:47:47",
-    "saved": false
-  },
-  {
-    "id": 2465257227411153100,
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T17:00:00",
-    "saved": false
-  },
-  {
-    "id": 4029372567837666962,
-    "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-    "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T16:44:28",
-    "saved": false
-  },
-  {
-    "id": 6475726987098447056,
-    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-    "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T16:33:45",
-    "saved": false
-  },
-  {
-    "id": -1266677512552881929,
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T16:30:00",
-    "saved": false
-  },
-  {
-    "id": -5606290572068493657,
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-09T15:25:26",
-    "saved": false
-  },
-  {
-    "id": -7143659142279134961,
-    "title": "Theta – A foundation model trained on neural network weights directly",
-    "link": "https://weightspacelabs.ai/theta/",
+    "id": 6705529707538317603,
+    "title": "Artex: AI autonomous penetration testing system",
+    "link": "https://github.com/BaaRai/ARTEX",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-09T14:59:58",
+    "date": "2026-12-11T00:31:36",
+    "saved": false
+  },
+  {
+    "id": -3709497232064726891,
+    "title": "It shouldn’t be this easy to launch an online smear campaign",
+    "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T23:08:36",
+    "saved": false
+  },
+  {
+    "id": -6310399298328511160,
+    "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+    "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T21:58:08",
+    "saved": false
+  },
+  {
+    "id": 8133164895449060372,
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T21:14:59",
+    "saved": false
+  },
+  {
+    "id": 7033821492102198533,
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+    "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T21:09:57",
+    "saved": false
+  },
+  {
+    "id": -1869750262133477675,
+    "title": "Allstate’s website is down again, while agents complain of continued outages",
+    "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T19:18:10",
+    "saved": false
+  },
+  {
+    "id": 7379440805848018434,
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T18:49:39",
+    "saved": false
+  },
+  {
+    "id": -1537819321248594805,
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T16:39:55",
+    "saved": false
+  },
+  {
+    "id": -3836148579572523080,
+    "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+    "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T16:00:00",
+    "saved": false
+  },
+  {
+    "id": -5128148083186927354,
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T15:20:13",
+    "saved": false
+  },
+  {
+    "id": -2949692813029443319,
+    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+    "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T14:00:00",
+    "saved": false
+  },
+  {
+    "id": 8441312006633300691,
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-10T13:00:00",
+    "saved": false
+  },
+  {
+    "id": 8581408997298412113,
+    "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
+    "link": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-09T10:58:22",
     "saved": false
   }
 ]

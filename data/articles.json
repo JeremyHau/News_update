@@ -1,33 +1,96 @@
 [
   {
-    "id": -5800338786727861376,
-    "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "id": -5038381354843672793,
+    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "link": "https://eraofai.org/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-11T02:39:54",
+    "date": "2026-12-12T01:34:36",
     "saved": false
   },
   {
-    "id": -7379469064316229131,
-    "title": "Pretraining Data Can Play a Large Role in Misalignment",
-    "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "id": 2806213683277132181,
+    "title": "TensorFlow Enters Maintenance Mode",
+    "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-11T01:42:06",
+    "date": "2026-12-11T23:26:07",
     "saved": false
   },
   {
-    "id": 6705529707538317603,
-    "title": "Artex: AI autonomous penetration testing system",
-    "link": "https://github.com/BaaRai/ARTEX",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-11T00:31:36",
+    "id": -8052372391072424674,
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-11T20:57:05",
     "saved": false
   },
   {
-    "id": -3709497232064726891,
+    "id": -7659968906078133841,
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-11T18:35:40",
+    "saved": false
+  },
+  {
+    "id": 1420324887468376998,
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "link": "https://arxiv.org/abs/2509.24372",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-11T17:12:56",
+    "saved": false
+  },
+  {
+    "id": 6931383346106514873,
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-11T16:10:27",
+    "saved": false
+  },
+  {
+    "id": -2559194186913948935,
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-11T16:05:06",
+    "saved": false
+  },
+  {
+    "id": -6386389407328155770,
+    "title": "Ask HN: Technical books for learning AI?",
+    "link": "https://news.ycombinator.com/item?id=50854831",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-11T15:57:15",
+    "saved": false
+  },
+  {
+    "id": 3179545574655874106,
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-11T07:41:20",
+    "saved": false
+  },
+  {
+    "id": 6433507288572645422,
+    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-11T06:13:00",
+    "saved": false
+  },
+  {
+    "id": -1884187057606487631,
     "title": "It shouldn’t be this easy to launch an online smear campaign",
     "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
     "source": "TechCrunch",
@@ -36,7 +99,7 @@
     "saved": false
   },
   {
-    "id": -6310399298328511160,
+    "id": 5558557820224544219,
     "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
     "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
     "source": "TechCrunch",
@@ -45,7 +108,7 @@
     "saved": false
   },
   {
-    "id": 8133164895449060372,
+    "id": 5802793040691831609,
     "title": "Google engineer resigns over ‘reckless pace of AI development’",
     "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
     "source": "TechCrunch",
@@ -54,7 +117,7 @@
     "saved": false
   },
   {
-    "id": 7033821492102198533,
+    "id": 8445375489765423829,
     "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
     "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
     "source": "TechCrunch",
@@ -63,7 +126,7 @@
     "saved": false
   },
   {
-    "id": -1869750262133477675,
+    "id": -5783546673628807786,
     "title": "Allstate’s website is down again, while agents complain of continued outages",
     "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
     "source": "TechCrunch",
@@ -72,7 +135,7 @@
     "saved": false
   },
   {
-    "id": 7379440805848018434,
+    "id": -3593364755151994253,
     "title": "Gemini in Chrome can now automatically apply saved AI skills",
     "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
     "source": "TechCrunch",
@@ -81,57 +144,12 @@
     "saved": false
   },
   {
-    "id": -1537819321248594805,
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-10T16:39:55",
-    "saved": false
-  },
-  {
-    "id": -3836148579572523080,
-    "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-    "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-10T16:00:00",
-    "saved": false
-  },
-  {
-    "id": -5128148083186927354,
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-10T15:20:13",
-    "saved": false
-  },
-  {
-    "id": -2949692813029443319,
-    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-    "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-10T14:00:00",
-    "saved": false
-  },
-  {
-    "id": 8441312006633300691,
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-10T13:00:00",
-    "saved": false
-  },
-  {
-    "id": 8581408997298412113,
-    "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
-    "link": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
+    "id": -812042448057239155,
+    "title": "France's first electronic instrument library to open in Saint-Denis",
+    "link": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-09T10:58:22",
+    "date": "2026-12-08T10:53:37",
     "saved": false
   }
 ]

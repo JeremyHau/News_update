@@ -1,6 +1,69 @@
 [
   {
-    "id": 4993041031052175919,
+    "id": 4885114561181072863,
+    "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+    "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T01:25:21",
+    "saved": false
+  },
+  {
+    "id": 3022872361903820099,
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T01:09:22",
+    "saved": false
+  },
+  {
+    "id": 1448510330576448096,
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T00:21:58",
+    "saved": false
+  },
+  {
+    "id": -6366959695940495774,
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "link": "https://wisdomtable.ai/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-16T23:02:25",
+    "saved": false
+  },
+  {
+    "id": -2441837305173563889,
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-16T20:48:54",
+    "saved": false
+  },
+  {
+    "id": 6366615415652548537,
+    "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+    "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-16T20:40:08",
+    "saved": false
+  },
+  {
+    "id": 7754434786887072467,
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-16T20:38:07",
+    "saved": false
+  },
+  {
+    "id": -6084269358276841819,
     "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
     "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
     "source": "TechCrunch",
@@ -9,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -4223231626503673989,
+    "id": -3714510826534624955,
     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
     "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
     "source": "TechCrunch",
@@ -18,16 +81,7 @@
     "saved": false
   },
   {
-    "id": 1447013683176400121,
-    "title": "LoomNano: Three tiny transformers you can train from scratch",
-    "link": "https://github.com/kaicianflone/LoomNano",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-16T17:40:07",
-    "saved": false
-  },
-  {
-    "id": -8822592739315981428,
+    "id": 4556094941937237401,
     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
     "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
     "source": "TechCrunch",
@@ -36,7 +90,7 @@
     "saved": false
   },
   {
-    "id": 5278084956890710755,
+    "id": 5840112725269361291,
     "title": "AI undermines decades of research on effective problem solving",
     "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
     "source": "Hacker News",
@@ -45,25 +99,7 @@
     "saved": false
   },
   {
-    "id": -1726166876163428986,
-    "title": "Allstate has been attacked almost continuously by AI tools",
-    "link": "https://www.allstate.com/serviceupdate",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-16T16:22:03",
-    "saved": false
-  },
-  {
-    "id": -2161147281257750891,
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-16T15:54:59",
-    "saved": false
-  },
-  {
-    "id": -1397856063783182517,
+    "id": 4180940917135102827,
     "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
     "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
     "source": "TechCrunch",
@@ -72,7 +108,7 @@
     "saved": false
   },
   {
-    "id": 1409654715219409398,
+    "id": -3883587315125130617,
     "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
     "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
     "source": "TechCrunch",
@@ -81,84 +117,12 @@
     "saved": false
   },
   {
-    "id": 3152369901947297324,
+    "id": 8851458236186383996,
     "title": "Opensky – Open-source alternative to OpenAI Skydive",
     "link": "https://github.com/saadkamal/opensky",
     "source": "Hacker News",
     "category": "ai",
     "date": "2026-12-16T15:19:06",
-    "saved": false
-  },
-  {
-    "id": -6640369569871220852,
-    "title": "Orange Collective has a new playbook for AI-native venture capital",
-    "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T15:15:05",
-    "saved": false
-  },
-  {
-    "id": 5322921663585775048,
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T14:00:00",
-    "saved": false
-  },
-  {
-    "id": 3712920376163423869,
-    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-    "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T00:30:00",
-    "saved": false
-  },
-  {
-    "id": 6057205910942357616,
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-15T23:48:41",
-    "saved": false
-  },
-  {
-    "id": -3324553573526866507,
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-15T23:35:00",
-    "saved": false
-  },
-  {
-    "id": -8722230952730442078,
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-15T20:49:47",
-    "saved": false
-  },
-  {
-    "id": -4082590724053697062,
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-15T20:28:45",
-    "saved": false
-  },
-  {
-    "id": -2185533432799955229,
-    "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-    "link": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-14T21:31:35",
     "saved": false
   }
 ]

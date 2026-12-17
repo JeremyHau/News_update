@@ -1,6 +1,51 @@
 [
   {
-    "id": 4885114561181072863,
+    "id": 4266447144592451089,
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T17:00:00",
+    "saved": false
+  },
+  {
+    "id": 7782529552266170994,
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T15:21:16",
+    "saved": false
+  },
+  {
+    "id": -2868412111236551578,
+    "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+    "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T15:00:00",
+    "saved": false
+  },
+  {
+    "id": -4808479004923455475,
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "link": "https://news.ycombinator.com/item?id=50936177",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-17T14:24:41",
+    "saved": false
+  },
+  {
+    "id": -1611097170404179847,
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T04:53:24",
+    "saved": false
+  },
+  {
+    "id": -7758158288424192136,
     "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
     "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
     "source": "TechCrunch",
@@ -9,7 +54,7 @@
     "saved": false
   },
   {
-    "id": 3022872361903820099,
+    "id": -6839256329426991351,
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
     "source": "TechCrunch",
@@ -18,7 +63,7 @@
     "saved": false
   },
   {
-    "id": 1448510330576448096,
+    "id": -2181965547785848366,
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
     "source": "TechCrunch",
@@ -27,16 +72,7 @@
     "saved": false
   },
   {
-    "id": -6366959695940495774,
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "link": "https://wisdomtable.ai/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-16T23:02:25",
-    "saved": false
-  },
-  {
-    "id": -2441837305173563889,
+    "id": -4437245443295998763,
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
     "source": "TechCrunch",
@@ -45,84 +81,12 @@
     "saved": false
   },
   {
-    "id": 6366615415652548537,
+    "id": -3149669717322821193,
     "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
     "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-16T20:40:08",
-    "saved": false
-  },
-  {
-    "id": 7754434786887072467,
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T20:38:07",
-    "saved": false
-  },
-  {
-    "id": -6084269358276841819,
-    "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-    "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T20:22:00",
-    "saved": false
-  },
-  {
-    "id": -3714510826534624955,
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T19:13:34",
-    "saved": false
-  },
-  {
-    "id": 4556094941937237401,
-    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T17:39:53",
-    "saved": false
-  },
-  {
-    "id": 5840112725269361291,
-    "title": "AI undermines decades of research on effective problem solving",
-    "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-16T16:23:17",
-    "saved": false
-  },
-  {
-    "id": 4180940917135102827,
-    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T15:54:58",
-    "saved": false
-  },
-  {
-    "id": -3883587315125130617,
-    "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-    "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T15:43:42",
-    "saved": false
-  },
-  {
-    "id": 8851458236186383996,
-    "title": "Opensky – Open-source alternative to OpenAI Skydive",
-    "link": "https://github.com/saadkamal/opensky",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-16T15:19:06",
     "saved": false
   }
 ]

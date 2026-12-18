@@ -1,7 +1,34 @@
 [
   {
-    "id": 2278822435272913088,
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "id": -8761325861425337938,
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-18T16:00:00",
+    "saved": false
+  },
+  {
+    "id": 4280225577342713994,
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "link": "https://hamel.dev/blog/posts/benchmarks/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-18T08:44:07",
+    "saved": false
+  },
+  {
+    "id": 7523175067703699105,
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "link": "https://github.com/web-casa/divemakeup",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-18T05:30:04",
+    "saved": false
+  },
+  {
+    "id": -203749090382995761,
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "source": "TechCrunch",
     "category": "tech",
@@ -9,16 +36,7 @@
     "saved": false
   },
   {
-    "id": 8881846397607564263,
-    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "link": "https://www.workatastartup.com/jobs/131519",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-17T21:00:10",
-    "saved": false
-  },
-  {
-    "id": -5749732831618760300,
+    "id": -1964830274046397505,
     "title": "Mistral takes aim at China’s open AI dominance with two new models",
     "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "source": "TechCrunch",
@@ -27,7 +45,7 @@
     "saved": false
   },
   {
-    "id": 5110735631575011175,
+    "id": -7289005733555858123,
     "title": "Claude will now let you trigger tasks and write emails by voice",
     "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
     "source": "TechCrunch",
@@ -36,16 +54,7 @@
     "saved": false
   },
   {
-    "id": 6922097656611125267,
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-17T17:43:42",
-    "saved": false
-  },
-  {
-    "id": 1387961935455850428,
+    "id": 759848494106272474,
     "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
     "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
     "source": "TechCrunch",
@@ -54,8 +63,8 @@
     "saved": false
   },
   {
-    "id": 6289833806186438437,
-    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "id": 892683798976782337,
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
     "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
     "source": "TechCrunch",
     "category": "tech",
@@ -63,16 +72,7 @@
     "saved": false
   },
   {
-    "id": -170485706687209212,
-    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-    "link": "https://news.ycombinator.com/item?id=50936177",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-17T14:24:41",
-    "saved": false
-  },
-  {
-    "id": -6263443612961985921,
+    "id": 3830002458678810417,
     "title": "Gmail \"Send as\" for third-party accounts is staying",
     "link": "https://support.google.com/mail/answer/17101213?hl=en",
     "source": "Hacker News",

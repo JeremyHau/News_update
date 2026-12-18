@@ -1,6 +1,60 @@
 [
   {
-    "id": 4266447144592451089,
+    "id": 2278822435272913088,
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-18T01:32:25",
+    "saved": false
+  },
+  {
+    "id": 8881846397607564263,
+    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "link": "https://www.workatastartup.com/jobs/131519",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-17T21:00:10",
+    "saved": false
+  },
+  {
+    "id": -5749732831618760300,
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T18:29:37",
+    "saved": false
+  },
+  {
+    "id": 5110735631575011175,
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T18:00:08",
+    "saved": false
+  },
+  {
+    "id": 6922097656611125267,
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-17T17:43:42",
+    "saved": false
+  },
+  {
+    "id": 1387961935455850428,
+    "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+    "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-17T17:30:00",
+    "saved": false
+  },
+  {
+    "id": 6289833806186438437,
     "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
     "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
     "source": "TechCrunch",
@@ -9,25 +63,7 @@
     "saved": false
   },
   {
-    "id": 7782529552266170994,
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-17T15:21:16",
-    "saved": false
-  },
-  {
-    "id": -2868412111236551578,
-    "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-    "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-17T15:00:00",
-    "saved": false
-  },
-  {
-    "id": -4808479004923455475,
+    "id": -170485706687209212,
     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
     "link": "https://news.ycombinator.com/item?id=50936177",
     "source": "Hacker News",
@@ -36,57 +72,12 @@
     "saved": false
   },
   {
-    "id": -1611097170404179847,
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-17T04:53:24",
-    "saved": false
-  },
-  {
-    "id": -7758158288424192136,
-    "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-    "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-17T01:25:21",
-    "saved": false
-  },
-  {
-    "id": -6839256329426991351,
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-17T01:09:22",
-    "saved": false
-  },
-  {
-    "id": -2181965547785848366,
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-17T00:21:58",
-    "saved": false
-  },
-  {
-    "id": -4437245443295998763,
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T20:48:54",
-    "saved": false
-  },
-  {
-    "id": -3149669717322821193,
-    "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-    "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-16T20:40:08",
+    "id": -6263443612961985921,
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "link": "https://support.google.com/mail/answer/17101213?hl=en",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-17T06:42:36",
     "saved": false
   }
 ]

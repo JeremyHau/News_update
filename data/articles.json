@@ -1,24 +1,60 @@
 [
   {
-    "id": 7905030293679965582,
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "id": 6578578711172084691,
+    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+    "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-19T13:39:22",
+    "date": "2026-12-20T01:22:26",
     "saved": false
   },
   {
-    "id": -4586264446406014692,
-    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-    "link": "https://news.ycombinator.com/item?id=50962809",
+    "id": 4129137236314138872,
+    "title": "SSHush – a policy-aware SSH agent",
+    "link": "https://sshu.sh/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-19T08:04:59",
+    "date": "2026-12-19T22:27:57",
     "saved": false
   },
   {
-    "id": 6538619539198770716,
+    "id": -4567519122849070109,
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-19T20:49:45",
+    "saved": false
+  },
+  {
+    "id": 2352952585830380353,
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-19T20:43:28",
+    "saved": false
+  },
+  {
+    "id": 4206845509058467985,
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-19T20:05:57",
+    "saved": false
+  },
+  {
+    "id": -5462077430514844815,
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-19T20:02:01",
+    "saved": false
+  },
+  {
+    "id": 4881561361916819510,
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "source": "TechCrunch",
@@ -27,7 +63,7 @@
     "saved": false
   },
   {
-    "id": 3436443362230482858,
+    "id": -3241163269938037586,
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
     "source": "TechCrunch",
@@ -36,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -1861886766112699137,
+    "id": 6286562996475016841,
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
     "source": "TechCrunch",
@@ -45,7 +81,16 @@
     "saved": false
   },
   {
-    "id": 1806088208182646376,
+    "id": -8457646374468289594,
+    "title": "City Wikis could make the internet kinda fun again",
+    "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-18T18:47:10",
+    "saved": false
+  },
+  {
+    "id": 6849119755967874742,
     "title": "OpenAI adds live video chat to ChatGPT",
     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "source": "TechCrunch",
@@ -54,21 +99,12 @@
     "saved": false
   },
   {
-    "id": -6921600166785336385,
+    "id": 5357914743234933706,
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-18T01:32:25",
-    "saved": false
-  },
-  {
-    "id": -2116746600749195150,
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-17T18:29:37",
     "saved": false
   }
 ]

@@ -1,33 +1,87 @@
 [
   {
-    "id": -5484729697242031147,
-    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-    "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T01:58:31",
+    "id": 8801661347885381735,
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T20:14:47",
     "saved": false
   },
   {
-    "id": -1947928923464438073,
-    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T01:45:19",
+    "id": -2144053273437569167,
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T18:13:37",
     "saved": false
   },
   {
-    "id": 2997174560368653561,
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T01:30:52",
+    "id": 8502588856355250111,
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T18:05:35",
     "saved": false
   },
   {
-    "id": 4337893674643783023,
+    "id": 4910508287521563335,
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T17:00:00",
+    "saved": false
+  },
+  {
+    "id": 8148549920874336615,
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T16:42:11",
+    "saved": false
+  },
+  {
+    "id": 8033767588040138320,
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-21T15:50:02",
+    "saved": false
+  },
+  {
+    "id": 2751376328058833749,
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T14:52:36",
+    "saved": false
+  },
+  {
+    "id": -1321913832292107363,
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+    "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T14:34:10",
+    "saved": false
+  },
+  {
+    "id": 5000591983923883054,
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-21T12:54:46",
+    "saved": false
+  },
+  {
+    "id": 3160075351350685916,
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "source": "TechCrunch",
@@ -36,16 +90,7 @@
     "saved": false
   },
   {
-    "id": -3069184985103215304,
-    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T00:41:17",
-    "saved": false
-  },
-  {
-    "id": -7349333378494085865,
+    "id": 6287116157803914726,
     "title": "‘Dune’ director says ‘there’s no AI in the film’",
     "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
     "source": "TechCrunch",
@@ -54,7 +99,7 @@
     "saved": false
   },
   {
-    "id": 3168509092064831832,
+    "id": -2502909866630967847,
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
     "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "source": "TechCrunch",
@@ -63,7 +108,7 @@
     "saved": false
   },
   {
-    "id": -3219027076450823741,
+    "id": 2216021177574373564,
     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
     "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
     "source": "TechCrunch",
@@ -72,7 +117,7 @@
     "saved": false
   },
   {
-    "id": -4249202669135794336,
+    "id": 1432196991763331952,
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
     "source": "TechCrunch",
@@ -81,7 +126,7 @@
     "saved": false
   },
   {
-    "id": -6895181784106663303,
+    "id": -1983850037142521133,
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
     "source": "TechCrunch",
@@ -90,30 +135,12 @@
     "saved": false
   },
   {
-    "id": 8890099470698995754,
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-18T23:43:27",
-    "saved": false
-  },
-  {
-    "id": -3459128720346950078,
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-18T22:19:44",
-    "saved": false
-  },
-  {
-    "id": -244805488496125819,
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-18T20:48:26",
+    "id": 2030780832707330198,
+    "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
+    "link": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-19T06:11:28",
     "saved": false
   }
 ]

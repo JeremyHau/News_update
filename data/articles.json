@@ -1,6 +1,69 @@
 [
   {
-    "id": 6304641522343401104,
+    "id": -5484729697242031147,
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-21T01:58:31",
+    "saved": false
+  },
+  {
+    "id": -1947928923464438073,
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-21T01:45:19",
+    "saved": false
+  },
+  {
+    "id": 2997174560368653561,
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-21T01:30:52",
+    "saved": false
+  },
+  {
+    "id": 4337893674643783023,
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-21T01:00:00",
+    "saved": false
+  },
+  {
+    "id": -3069184985103215304,
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-21T00:41:17",
+    "saved": false
+  },
+  {
+    "id": -7349333378494085865,
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-20T21:48:42",
+    "saved": false
+  },
+  {
+    "id": 3168509092064831832,
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-20T17:26:34",
+    "saved": false
+  },
+  {
+    "id": -3219027076450823741,
     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
     "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
     "source": "TechCrunch",
@@ -9,16 +72,7 @@
     "saved": false
   },
   {
-    "id": 6064903574790703159,
-    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-    "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-20T15:23:44",
-    "saved": false
-  },
-  {
-    "id": 8276698586077138183,
+    "id": -4249202669135794336,
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
     "source": "TechCrunch",
@@ -27,7 +81,7 @@
     "saved": false
   },
   {
-    "id": -8092529812533554711,
+    "id": -6895181784106663303,
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
     "source": "TechCrunch",
@@ -36,7 +90,7 @@
     "saved": false
   },
   {
-    "id": -5290632894985073651,
+    "id": 8890099470698995754,
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "source": "TechCrunch",
@@ -45,7 +99,7 @@
     "saved": false
   },
   {
-    "id": 948185921600301471,
+    "id": -3459128720346950078,
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
     "source": "TechCrunch",
@@ -54,39 +108,12 @@
     "saved": false
   },
   {
-    "id": 1111458065593525523,
+    "id": -244805488496125819,
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-18T20:48:26",
-    "saved": false
-  },
-  {
-    "id": 2570060846170045891,
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-18T16:00:00",
-    "saved": false
-  },
-  {
-    "id": 5069133173918756167,
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-18T01:32:25",
-    "saved": false
-  },
-  {
-    "id": 4201194083876186162,
-    "title": "The reconstructed Simula 1986 standard is now available",
-    "link": "https://news.ycombinator.com/item?id=50929628",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-17T02:15:52",
     "saved": false
   }
 ]

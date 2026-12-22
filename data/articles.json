@@ -1,24 +1,42 @@
 [
   {
-    "id": 8848281905167938288,
-    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-    "link": "https://twitter.com/littmath/status/2135122318204526837",
+    "id": 8551966639675416832,
+    "title": "You probably want to train your own decision model",
+    "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-21T23:59:00",
+    "date": "2026-12-22T16:53:20",
     "saved": false
   },
   {
-    "id": 1834427284518681581,
-    "title": "Apple Container (2025)",
-    "link": "https://github.com/apple/container",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T23:42:42",
+    "id": 1426068572127428584,
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-22T16:41:50",
     "saved": false
   },
   {
-    "id": 5536021781667258206,
+    "id": -7160507938319852621,
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "link": "https://mistral.ai/news/mistral-discovery/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-22T15:58:09",
+    "saved": false
+  },
+  {
+    "id": -7593140620199825409,
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-22T13:33:18",
+    "saved": false
+  },
+  {
+    "id": -1541886559124881212,
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
     "source": "TechCrunch",
@@ -27,7 +45,7 @@
     "saved": false
   },
   {
-    "id": -4787520212994752455,
+    "id": -4563373202646411744,
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
     "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "source": "TechCrunch",
@@ -36,7 +54,7 @@
     "saved": false
   },
   {
-    "id": 1076919961085762239,
+    "id": -8146208473140095011,
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
     "source": "TechCrunch",
@@ -45,16 +63,7 @@
     "saved": false
   },
   {
-    "id": 5058408195154749225,
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "link": "https://commontraces.org/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T19:52:37",
-    "saved": false
-  },
-  {
-    "id": 1239685829900551811,
+    "id": -603842438531487486,
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
     "source": "TechCrunch",
@@ -63,7 +72,7 @@
     "saved": false
   },
   {
-    "id": 8067800457869354890,
+    "id": -9081878215214632189,
     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
     "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
     "source": "TechCrunch",
@@ -72,7 +81,7 @@
     "saved": false
   },
   {
-    "id": -2731811801694167688,
+    "id": -2236881519386307337,
     "title": "Earendil releases Pi Roam, an open source agentic operating system",
     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
     "source": "TechCrunch",
@@ -81,7 +90,7 @@
     "saved": false
   },
   {
-    "id": 8312654273748169678,
+    "id": -8724982180913907452,
     "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
     "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
     "source": "TechCrunch",
@@ -90,75 +99,12 @@
     "saved": false
   },
   {
-    "id": 6084431921544512791,
-    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-    "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T15:50:02",
-    "saved": false
-  },
-  {
-    "id": 4618565018950818026,
+    "id": 7933749327676971583,
     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
     "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-21T14:52:36",
-    "saved": false
-  },
-  {
-    "id": 3577609162687580213,
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-    "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-21T14:34:10",
-    "saved": false
-  },
-  {
-    "id": 2912487151254692910,
-    "title": "OpenAI Voyager",
-    "link": "https://openai.com/index/voyager/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-21T13:58:01",
-    "saved": false
-  },
-  {
-    "id": 8753434535468733465,
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-21T01:00:00",
-    "saved": false
-  },
-  {
-    "id": 4260272019020358918,
-    "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-    "link": "https://github.com/vjeux/slean",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-20T22:13:35",
-    "saved": false
-  },
-  {
-    "id": 5100420797310461849,
-    "title": "‘Dune’ director says ‘there’s no AI in the film’",
-    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-20T21:48:42",
-    "saved": false
-  },
-  {
-    "id": -3805439770972295462,
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-20T17:26:34",
     "saved": false
   }
 ]

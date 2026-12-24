@@ -1,6 +1,51 @@
 [
   {
-    "id": -4883763969832893809,
+    "id": 3913309730797548311,
+    "title": "Ono-Sendai Model 7",
+    "link": "https://runbeyondreality.com/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-23T23:06:06",
+    "saved": false
+  },
+  {
+    "id": 4741928124466411580,
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-23T22:19:38",
+    "saved": false
+  },
+  {
+    "id": 5793821768985656620,
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-23T19:56:25",
+    "saved": false
+  },
+  {
+    "id": -2100531009700686142,
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "link": "https://news.ycombinator.com/item?id=51027707",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-23T19:26:21",
+    "saved": false
+  },
+  {
+    "id": 2643527187069192180,
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-23T18:51:10",
+    "saved": false
+  },
+  {
+    "id": -1034548416544220346,
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
     "source": "TechCrunch",
@@ -9,7 +54,7 @@
     "saved": false
   },
   {
-    "id": 4246925055125030673,
+    "id": 5152658036438603288,
     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
     "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
     "source": "Hacker News",
@@ -18,7 +63,7 @@
     "saved": false
   },
   {
-    "id": 4892365210272934805,
+    "id": -6510053511710255353,
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
     "source": "TechCrunch",
@@ -27,43 +72,7 @@
     "saved": false
   },
   {
-    "id": 6177523071789854897,
-    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-    "link": "https://yle.fi/a/74-20263893",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-23T14:00:19",
-    "saved": false
-  },
-  {
-    "id": -218849740898175156,
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "link": "https://github.com/erfanzar/inferrex",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-23T13:43:24",
-    "saved": false
-  },
-  {
-    "id": -3286542947239041122,
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-23T13:19:20",
-    "saved": false
-  },
-  {
-    "id": -7454782253821323148,
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "link": "https://news.ycombinator.com/item?id=51020354",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-23T08:57:45",
-    "saved": false
-  },
-  {
-    "id": -6869174680701218866,
+    "id": 44433166662033450,
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "source": "TechCrunch",
@@ -72,7 +81,7 @@
     "saved": false
   },
   {
-    "id": -3821202222492500732,
+    "id": -7307783310533461401,
     "title": "AI agents are asking questions about their consciousness",
     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
     "source": "TechCrunch",
@@ -81,7 +90,7 @@
     "saved": false
   },
   {
-    "id": 6791187596776144060,
+    "id": -4796992228930161193,
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
     "source": "TechCrunch",
@@ -90,7 +99,7 @@
     "saved": false
   },
   {
-    "id": -8718682091946380795,
+    "id": -6397052349256692929,
     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
     "source": "TechCrunch",
@@ -99,7 +108,7 @@
     "saved": false
   },
   {
-    "id": -3976492785930234119,
+    "id": 5064221138498461120,
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
     "source": "TechCrunch",
@@ -108,30 +117,12 @@
     "saved": false
   },
   {
-    "id": 641676619260398952,
+    "id": -5834150210152022276,
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
     "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-21T21:35:40",
-    "saved": false
-  },
-  {
-    "id": -3720913597610516194,
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-21T20:14:47",
-    "saved": false
-  },
-  {
-    "id": -8863467821475776839,
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-21T18:13:37",
     "saved": false
   }
 ]

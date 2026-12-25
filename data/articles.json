@@ -1,6 +1,24 @@
 [
   {
-    "id": 1376684095485134749,
+    "id": 4570365173403259095,
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-24T22:32:42",
+    "saved": false
+  },
+  {
+    "id": 6743002689905530500,
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "link": "https://calif.io/research/airdrop",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-24T21:42:31",
+    "saved": false
+  },
+  {
+    "id": 797731156917065323,
     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
     "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
     "source": "TechCrunch",
@@ -9,25 +27,16 @@
     "saved": false
   },
   {
-    "id": -2518489024264489141,
-    "title": "OpenAI has banned composing music in Codex",
-    "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "id": 2876062386039415573,
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-24T12:47:51",
+    "date": "2026-12-24T03:58:11",
     "saved": false
   },
   {
-    "id": -3721148453671567252,
-    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-24T11:33:09",
-    "saved": false
-  },
-  {
-    "id": 4056482370540100888,
+    "id": -4402187372722364315,
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "source": "TechCrunch",
@@ -36,7 +45,16 @@
     "saved": false
   },
   {
-    "id": -4853858319237029913,
+    "id": 4001855541150464813,
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-23T19:17:45",
+    "saved": false
+  },
+  {
+    "id": -4396395341301930093,
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "source": "TechCrunch",
@@ -45,7 +63,7 @@
     "saved": false
   },
   {
-    "id": -6379794825259218728,
+    "id": -869588729785566650,
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
     "source": "TechCrunch",
@@ -54,7 +72,7 @@
     "saved": false
   },
   {
-    "id": 4480480360330714927,
+    "id": -4135211616754900274,
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
     "source": "TechCrunch",
@@ -63,16 +81,7 @@
     "saved": false
   },
   {
-    "id": -5798715873586396590,
-    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-23T12:35:09",
-    "saved": false
-  },
-  {
-    "id": -4037257895133968325,
+    "id": 4442182017303827438,
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "source": "TechCrunch",
@@ -81,7 +90,7 @@
     "saved": false
   },
   {
-    "id": 9191720145063341820,
+    "id": 4179820298137772658,
     "title": "AI agents are asking questions about their consciousness",
     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
     "source": "TechCrunch",
@@ -90,30 +99,12 @@
     "saved": false
   },
   {
-    "id": 1312915884782693584,
-    "title": "White-tailed deer glow under UV light, generating photoluminescence",
-    "link": "https://news.uga.edu/glowing-deer/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-22T17:27:32",
-    "saved": false
-  },
-  {
-    "id": -7016859198145727479,
+    "id": -1169452968105796331,
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-22T16:41:50",
-    "saved": false
-  },
-  {
-    "id": 2948353370541165878,
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-22T13:33:18",
     "saved": false
   }
 ]

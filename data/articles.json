@@ -1,15 +1,24 @@
 [
   {
-    "id": -612594496138533579,
-    "title": "Ask HN: How Would AI Smell?",
-    "link": "https://news.ycombinator.com/item?id=51069669",
+    "id": 6773215687914112389,
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-27T02:48:26",
+    "date": "2026-12-27T13:29:24",
     "saved": false
   },
   {
-    "id": -20974888691718955,
+    "id": 6065160559113809612,
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "link": "https://www.nippon.com/en/articles/-/58275",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-27T09:16:39",
+    "saved": false
+  },
+  {
+    "id": -1027790445112675,
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "source": "TechCrunch",
@@ -18,7 +27,7 @@
     "saved": false
   },
   {
-    "id": -7000787270884590061,
+    "id": 8834254789759892080,
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
     "source": "TechCrunch",
@@ -27,34 +36,7 @@
     "saved": false
   },
   {
-    "id": 4622989504270955710,
-    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-26T17:35:31",
-    "saved": false
-  },
-  {
-    "id": 5455820481296027214,
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-26T16:19:19",
-    "saved": false
-  },
-  {
-    "id": -3465378666826075805,
-    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-    "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-26T06:07:48",
-    "saved": false
-  },
-  {
-    "id": 3584220329810866994,
+    "id": 4838122725381905216,
     "title": "2026 was the year AI pace-quitting became a thing",
     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "source": "TechCrunch",
@@ -63,7 +45,7 @@
     "saved": false
   },
   {
-    "id": 4499792653575656896,
+    "id": -6878436672457805528,
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "source": "TechCrunch",
@@ -72,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -4151113860088152225,
+    "id": -2304675927056853492,
     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
     "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
     "source": "TechCrunch",
@@ -81,7 +63,16 @@
     "saved": false
   },
   {
-    "id": 8195172921872093356,
+    "id": 7559646304663021940,
+    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "link": "https://github.com/LewisOrton/tailremote",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-24T12:27:54",
+    "saved": false
+  },
+  {
+    "id": -4034547966719057281,
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "source": "TechCrunch",
@@ -90,39 +81,12 @@
     "saved": false
   },
   {
-    "id": -4665940193381842107,
+    "id": -7647729163748116897,
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-23T18:51:10",
-    "saved": false
-  },
-  {
-    "id": 2847217537885986010,
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-23T18:12:10",
-    "saved": false
-  },
-  {
-    "id": -446292384916809885,
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-23T16:43:29",
-    "saved": false
-  },
-  {
-    "id": -1074104682824562068,
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-22T21:13:30",
     "saved": false
   }
 ]

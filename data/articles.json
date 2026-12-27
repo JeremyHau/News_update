@@ -1,6 +1,42 @@
 [
   {
-    "id": 1320396579884722510,
+    "id": -612594496138533579,
+    "title": "Ask HN: How Would AI Smell?",
+    "link": "https://news.ycombinator.com/item?id=51069669",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-27T02:48:26",
+    "saved": false
+  },
+  {
+    "id": -20974888691718955,
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-26T21:30:32",
+    "saved": false
+  },
+  {
+    "id": -7000787270884590061,
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-26T18:25:12",
+    "saved": false
+  },
+  {
+    "id": 4622989504270955710,
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-26T17:35:31",
+    "saved": false
+  },
+  {
+    "id": 5455820481296027214,
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "source": "Hacker News",
@@ -9,25 +45,16 @@
     "saved": false
   },
   {
-    "id": 3188851988745054758,
-    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "id": -3465378666826075805,
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-26T15:20:23",
+    "date": "2026-12-26T06:07:48",
     "saved": false
   },
   {
-    "id": -5303757972319413414,
-    "title": "Lost our home in Georgia to eminent domain for a data center",
-    "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-26T13:05:59",
-    "saved": false
-  },
-  {
-    "id": 8257587705158939079,
+    "id": 3584220329810866994,
     "title": "2026 was the year AI pace-quitting became a thing",
     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "source": "TechCrunch",
@@ -36,7 +63,7 @@
     "saved": false
   },
   {
-    "id": -2996135823726976166,
+    "id": 4499792653575656896,
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "source": "TechCrunch",
@@ -45,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -9010066181190068608,
+    "id": -4151113860088152225,
     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
     "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
     "source": "TechCrunch",
@@ -54,7 +81,7 @@
     "saved": false
   },
   {
-    "id": 3936240859416667149,
+    "id": 8195172921872093356,
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "source": "TechCrunch",
@@ -63,7 +90,7 @@
     "saved": false
   },
   {
-    "id": 5206004735951955913,
+    "id": -4665940193381842107,
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "source": "TechCrunch",
@@ -72,7 +99,7 @@
     "saved": false
   },
   {
-    "id": 707189400723201941,
+    "id": 2847217537885986010,
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
     "source": "TechCrunch",
@@ -81,7 +108,7 @@
     "saved": false
   },
   {
-    "id": 8463302042235103918,
+    "id": -446292384916809885,
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
     "source": "TechCrunch",
@@ -90,21 +117,12 @@
     "saved": false
   },
   {
-    "id": 254689991029235411,
+    "id": -1074104682824562068,
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-22T21:13:30",
-    "saved": false
-  },
-  {
-    "id": 5180344396855197481,
-    "title": "AI agents are asking questions about their consciousness",
-    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-22T20:43:51",
     "saved": false
   }
 ]

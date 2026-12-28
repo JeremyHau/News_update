@@ -1,15 +1,69 @@
 [
   {
-    "id": -4209916118874076933,
-    "title": "AI in 2050: Three obsessions and a utopia",
-    "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-28T00:19:36",
+    "id": -6372436992415206419,
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-28T21:27:00",
     "saved": false
   },
   {
-    "id": 2468331777410296520,
+    "id": -3787415368432213298,
+    "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+    "link": "https://lamaterial.com/p/x2-six-flags-investigation",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-28T20:39:24",
+    "saved": false
+  },
+  {
+    "id": -7678732623931618512,
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-28T20:33:01",
+    "saved": false
+  },
+  {
+    "id": 3697931154349171784,
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-28T20:16:25",
+    "saved": false
+  },
+  {
+    "id": -6712918585345296658,
+    "title": "What will enter the public domain in 2027?",
+    "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-28T19:39:32",
+    "saved": false
+  },
+  {
+    "id": 4475949229187911983,
+    "title": "How Hinge is courting an AI-wary Gen Z",
+    "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-28T19:08:14",
+    "saved": false
+  },
+  {
+    "id": 5183391936028358819,
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-28T16:00:00",
+    "saved": false
+  },
+  {
+    "id": -5681654421196844000,
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "source": "TechCrunch",
@@ -18,7 +72,7 @@
     "saved": false
   },
   {
-    "id": 8008328320386764909,
+    "id": -1203747023216205123,
     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
     "source": "TechCrunch",
@@ -27,16 +81,7 @@
     "saved": false
   },
   {
-    "id": 1180970746867131024,
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-27T13:29:24",
-    "saved": false
-  },
-  {
-    "id": 5458484656604345597,
+    "id": 3777637019874515734,
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "source": "TechCrunch",
@@ -45,48 +90,12 @@
     "saved": false
   },
   {
-    "id": 1678546064060802379,
+    "id": 7832046811352560413,
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-26T18:25:12",
-    "saved": false
-  },
-  {
-    "id": 4090512133978901369,
-    "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
-    "link": "https://spectrum.ieee.org/wireless-network-over-air-computation",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-26T14:08:57",
-    "saved": false
-  },
-  {
-    "id": -1003232105523273809,
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-25T23:25:29",
-    "saved": false
-  },
-  {
-    "id": 5819422432251602832,
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-24T22:32:42",
-    "saved": false
-  },
-  {
-    "id": 3886922326899178763,
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-24T16:38:02",
     "saved": false
   }
 ]

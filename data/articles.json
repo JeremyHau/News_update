@@ -1,15 +1,24 @@
 [
   {
-    "id": -4045804364738772442,
-    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-    "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "id": 8021900579878812710,
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-29T16:35:56",
+    "date": "2026-12-30T02:47:06",
     "saved": false
   },
   {
-    "id": -2009734696620512959,
+    "id": -104312787589447861,
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-30T00:02:26",
+    "saved": false
+  },
+  {
+    "id": -1026214391318390647,
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "source": "TechCrunch",
@@ -18,7 +27,7 @@
     "saved": false
   },
   {
-    "id": 7073167655174577490,
+    "id": 1837694122957151276,
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "source": "TechCrunch",
@@ -27,16 +36,7 @@
     "saved": false
   },
   {
-    "id": -7316523246071431343,
-    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-29T11:37:46",
-    "saved": false
-  },
-  {
-    "id": 4696583026404895742,
+    "id": -2606388839904400407,
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "source": "TechCrunch",
@@ -45,7 +45,7 @@
     "saved": false
   },
   {
-    "id": 2171305433376291792,
+    "id": -2229560478452907672,
     "title": "Can a word-guessing game keep AI under control?",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "source": "TechCrunch",
@@ -54,7 +54,7 @@
     "saved": false
   },
   {
-    "id": 9119975490989206131,
+    "id": 7633159624522092311,
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "source": "TechCrunch",
@@ -63,7 +63,7 @@
     "saved": false
   },
   {
-    "id": -30784479202500583,
+    "id": -382221388001029883,
     "title": "How Hinge is courting an AI-wary Gen Z",
     "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
     "source": "TechCrunch",
@@ -72,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -2248576836539848664,
+    "id": 4598645320032096314,
     "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
     "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
     "source": "TechCrunch",
@@ -81,21 +81,12 @@
     "saved": false
   },
   {
-    "id": -5039294439761361322,
+    "id": 3337354428001766023,
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-27T22:15:00",
-    "saved": false
-  },
-  {
-    "id": 2767697080289067771,
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-27T19:32:22",
     "saved": false
   }
 ]

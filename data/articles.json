@@ -1,15 +1,42 @@
 [
   {
-    "id": 8021900579878812710,
-    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-    "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "id": 5683413030304800346,
+    "title": "Ladybird is now available for Windows",
+    "link": "https://ladybird.org/posts/windows-alpha/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-30T02:47:06",
+    "date": "2026-12-30T16:50:14",
     "saved": false
   },
   {
-    "id": -104312787589447861,
+    "id": 2828387917212107644,
+    "title": "How LLMs work, an intuitive and visual guide",
+    "link": "https://www.jonathanlhuang.com/llms/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-30T16:38:29",
+    "saved": false
+  },
+  {
+    "id": 589903061795962932,
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "link": "https://github.com/xraymemory/shrooms.md",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-30T16:34:35",
+    "saved": false
+  },
+  {
+    "id": -7320110170391992526,
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-30T15:27:00",
+    "saved": false
+  },
+  {
+    "id": 7827679930765805006,
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "source": "TechCrunch",
@@ -18,7 +45,7 @@
     "saved": false
   },
   {
-    "id": -1026214391318390647,
+    "id": -1268328785663997424,
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "source": "TechCrunch",
@@ -27,7 +54,7 @@
     "saved": false
   },
   {
-    "id": 1837694122957151276,
+    "id": 7927033565735332138,
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "source": "TechCrunch",
@@ -36,7 +63,7 @@
     "saved": false
   },
   {
-    "id": -2606388839904400407,
+    "id": 1931042440373417260,
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "source": "TechCrunch",
@@ -45,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -2229560478452907672,
+    "id": -6001888074061124749,
     "title": "Can a word-guessing game keep AI under control?",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "source": "TechCrunch",
@@ -54,7 +81,7 @@
     "saved": false
   },
   {
-    "id": 7633159624522092311,
+    "id": -6742448021341912808,
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "source": "TechCrunch",
@@ -63,7 +90,7 @@
     "saved": false
   },
   {
-    "id": -382221388001029883,
+    "id": -8197820425940641844,
     "title": "How Hinge is courting an AI-wary Gen Z",
     "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
     "source": "TechCrunch",
@@ -72,21 +99,12 @@
     "saved": false
   },
   {
-    "id": 4598645320032096314,
-    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-28T16:00:00",
-    "saved": false
-  },
-  {
-    "id": 3337354428001766023,
-    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-27T22:15:00",
+    "id": -8287870053127254507,
+    "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+    "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-27T20:21:44",
     "saved": false
   }
 ]

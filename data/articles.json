@@ -1,6 +1,15 @@
 [
   {
-    "id": 5683413030304800346,
+    "id": -7299229918792565166,
+    "title": "Is Kalshi stacked against the little guy?",
+    "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-30T18:49:46",
+    "saved": false
+  },
+  {
+    "id": 3554333313434862666,
     "title": "Ladybird is now available for Windows",
     "link": "https://ladybird.org/posts/windows-alpha/",
     "source": "Hacker News",
@@ -9,7 +18,7 @@
     "saved": false
   },
   {
-    "id": 2828387917212107644,
+    "id": -2297877057864552217,
     "title": "How LLMs work, an intuitive and visual guide",
     "link": "https://www.jonathanlhuang.com/llms/",
     "source": "Hacker News",
@@ -18,7 +27,7 @@
     "saved": false
   },
   {
-    "id": 589903061795962932,
+    "id": 3889534271905821197,
     "title": "Shrooms.md – recreational drugs for your agent",
     "link": "https://github.com/xraymemory/shrooms.md",
     "source": "Hacker News",
@@ -27,7 +36,7 @@
     "saved": false
   },
   {
-    "id": -7320110170391992526,
+    "id": -4216187275015267519,
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "source": "TechCrunch",
@@ -36,7 +45,7 @@
     "saved": false
   },
   {
-    "id": 7827679930765805006,
+    "id": -8360570867705480651,
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "source": "TechCrunch",
@@ -45,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -1268328785663997424,
+    "id": -8083944641878043454,
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "source": "TechCrunch",
@@ -54,7 +63,7 @@
     "saved": false
   },
   {
-    "id": 7927033565735332138,
+    "id": -5764879957538152904,
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "source": "TechCrunch",
@@ -63,7 +72,7 @@
     "saved": false
   },
   {
-    "id": 1931042440373417260,
+    "id": -3854342807477952818,
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "source": "TechCrunch",
@@ -72,7 +81,7 @@
     "saved": false
   },
   {
-    "id": -6001888074061124749,
+    "id": 8145244876854172448,
     "title": "Can a word-guessing game keep AI under control?",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "source": "TechCrunch",
@@ -81,30 +90,12 @@
     "saved": false
   },
   {
-    "id": -6742448021341912808,
+    "id": 1104126512043553507,
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-28T20:33:01",
-    "saved": false
-  },
-  {
-    "id": -8197820425940641844,
-    "title": "How Hinge is courting an AI-wary Gen Z",
-    "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-28T19:08:14",
-    "saved": false
-  },
-  {
-    "id": -8287870053127254507,
-    "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-    "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-27T20:21:44",
     "saved": false
   }
 ]

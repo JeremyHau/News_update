@@ -1,6 +1,42 @@
 [
   {
-    "id": -7299229918792565166,
+    "id": -7222300212586994703,
+    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-31T19:00:34",
+    "saved": false
+  },
+  {
+    "id": 1134601970887803086,
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-31T18:30:00",
+    "saved": false
+  },
+  {
+    "id": -4131453626787070347,
+    "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-31T16:22:24",
+    "saved": false
+  },
+  {
+    "id": -2714856413041223671,
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-31T15:01:25",
+    "saved": false
+  },
+  {
+    "id": -7483406948842453285,
     "title": "Is Kalshi stacked against the little guy?",
     "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
     "source": "TechCrunch",
@@ -9,34 +45,7 @@
     "saved": false
   },
   {
-    "id": 3554333313434862666,
-    "title": "Ladybird is now available for Windows",
-    "link": "https://ladybird.org/posts/windows-alpha/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-30T16:50:14",
-    "saved": false
-  },
-  {
-    "id": -2297877057864552217,
-    "title": "How LLMs work, an intuitive and visual guide",
-    "link": "https://www.jonathanlhuang.com/llms/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-30T16:38:29",
-    "saved": false
-  },
-  {
-    "id": 3889534271905821197,
-    "title": "Shrooms.md – recreational drugs for your agent",
-    "link": "https://github.com/xraymemory/shrooms.md",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-30T16:34:35",
-    "saved": false
-  },
-  {
-    "id": -4216187275015267519,
+    "id": -2612263683700555879,
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "source": "TechCrunch",
@@ -45,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -8360570867705480651,
+    "id": -7045791860828000738,
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "source": "TechCrunch",
@@ -54,7 +63,7 @@
     "saved": false
   },
   {
-    "id": -8083944641878043454,
+    "id": 3363575383796640255,
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "source": "TechCrunch",
@@ -63,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -5764879957538152904,
+    "id": 4521484806980418275,
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "source": "TechCrunch",
@@ -72,30 +81,30 @@
     "saved": false
   },
   {
-    "id": -3854342807477952818,
+    "id": 6510665564934889035,
+    "title": "Nice Plaintext Formats",
+    "link": "https://aartaka.me/plaintext-formats.html",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-29T15:18:35",
+    "saved": false
+  },
+  {
+    "id": 1652034203149927238,
+    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-29T13:33:18",
+    "saved": false
+  },
+  {
+    "id": -8457973531706202802,
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-28T22:30:28",
-    "saved": false
-  },
-  {
-    "id": 8145244876854172448,
-    "title": "Can a word-guessing game keep AI under control?",
-    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-28T21:27:00",
-    "saved": false
-  },
-  {
-    "id": 1104126512043553507,
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-28T20:33:01",
     "saved": false
   }
 ]

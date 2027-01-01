@@ -1,15 +1,51 @@
 [
   {
-    "id": -1636186279584959703,
-    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-31T22:05:10",
+    "id": 6248748216086835910,
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2027-01-01T18:00:00",
     "saved": false
   },
   {
-    "id": 2764158815011927844,
+    "id": 2095421247374949665,
+    "title": "Public Domain Day 2027 in Literature",
+    "link": "https://standardebooks.org/blog/public-domain-day-2027",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2027-01-01T15:09:29",
+    "saved": false
+  },
+  {
+    "id": -1570750532810143099,
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2027-01-01T15:04:49",
+    "saved": false
+  },
+  {
+    "id": 6310107366237627711,
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "link": "https://news.ycombinator.com/item?id=51146328",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2027-01-01T13:04:49",
+    "saved": false
+  },
+  {
+    "id": -3887630183557946717,
+    "title": "localhost has automatic subdomains",
+    "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2027-01-01T12:46:10",
+    "saved": false
+  },
+  {
+    "id": 1125379281074396387,
     "title": "AI is coming up with math that even experts find strange",
     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "source": "TechCrunch",
@@ -18,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -2732148584326537682,
+    "id": -547111700769501442,
     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
     "source": "TechCrunch",
@@ -27,16 +63,7 @@
     "saved": false
   },
   {
-    "id": -6431225380433210452,
-    "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
-    "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-31T15:09:57",
-    "saved": false
-  },
-  {
-    "id": -832024393660459778,
+    "id": 6949615456942311971,
     "title": "Is Kalshi stacked against the little guy?",
     "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
     "source": "TechCrunch",
@@ -45,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -6967709678052451426,
+    "id": -5881536328403042279,
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "source": "TechCrunch",
@@ -54,7 +81,7 @@
     "saved": false
   },
   {
-    "id": 7943493485910547173,
+    "id": 1833997963215404015,
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "source": "TechCrunch",
@@ -63,21 +90,12 @@
     "saved": false
   },
   {
-    "id": -2909039929824135244,
+    "id": 7511663240363665222,
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-29T16:05:00",
-    "saved": false
-  },
-  {
-    "id": 6612336780568236357,
-    "title": "AI will get cheaper to use, and pricier to build, in 2027",
-    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-29T15:45:00",
     "saved": false
   }
 ]

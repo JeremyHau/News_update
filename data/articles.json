@@ -1,15 +1,24 @@
 [
   {
-    "id": -7222300212586994703,
-    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-    "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "id": -1636186279584959703,
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-31T19:00:34",
+    "date": "2026-12-31T22:05:10",
     "saved": false
   },
   {
-    "id": 1134601970887803086,
+    "id": 2764158815011927844,
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "TechCrunch",
+    "category": "tech",
+    "date": "2026-12-31T19:27:58",
+    "saved": false
+  },
+  {
+    "id": -2732148584326537682,
     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
     "source": "TechCrunch",
@@ -18,25 +27,16 @@
     "saved": false
   },
   {
-    "id": -4131453626787070347,
-    "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-    "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+    "id": -6431225380433210452,
+    "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+    "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2026-12-31T16:22:24",
+    "date": "2026-12-31T15:09:57",
     "saved": false
   },
   {
-    "id": -2714856413041223671,
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-31T15:01:25",
-    "saved": false
-  },
-  {
-    "id": -7483406948842453285,
+    "id": -832024393660459778,
     "title": "Is Kalshi stacked against the little guy?",
     "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
     "source": "TechCrunch",
@@ -45,7 +45,7 @@
     "saved": false
   },
   {
-    "id": -2612263683700555879,
+    "id": -6967709678052451426,
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "source": "TechCrunch",
@@ -54,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -7045791860828000738,
+    "id": 7943493485910547173,
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "source": "TechCrunch",
@@ -63,7 +63,7 @@
     "saved": false
   },
   {
-    "id": 3363575383796640255,
+    "id": -2909039929824135244,
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "source": "TechCrunch",
@@ -72,39 +72,12 @@
     "saved": false
   },
   {
-    "id": 4521484806980418275,
+    "id": 6612336780568236357,
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "source": "TechCrunch",
     "category": "tech",
     "date": "2026-12-29T15:45:00",
-    "saved": false
-  },
-  {
-    "id": 6510665564934889035,
-    "title": "Nice Plaintext Formats",
-    "link": "https://aartaka.me/plaintext-formats.html",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-29T15:18:35",
-    "saved": false
-  },
-  {
-    "id": 1652034203149927238,
-    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-    "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-    "source": "Hacker News",
-    "category": "ai",
-    "date": "2026-12-29T13:33:18",
-    "saved": false
-  },
-  {
-    "id": -8457973531706202802,
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "source": "TechCrunch",
-    "category": "tech",
-    "date": "2026-12-28T22:30:28",
     "saved": false
   }
 ]

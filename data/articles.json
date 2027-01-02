@@ -1,6 +1,24 @@
 [
   {
-    "id": 6248748216086835910,
+    "id": 896234492438552634,
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2027-01-02T01:14:47",
+    "saved": false
+  },
+  {
+    "id": 1659355406923779083,
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "link": "https://arxiv.org/abs/2612.49265",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2027-01-01T20:54:03",
+    "saved": false
+  },
+  {
+    "id": -2569483484753447946,
     "title": "How to regain control of your feed if you’re sticking with social media",
     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
     "source": "TechCrunch",
@@ -9,25 +27,25 @@
     "saved": false
   },
   {
-    "id": 2095421247374949665,
-    "title": "Public Domain Day 2027 in Literature",
-    "link": "https://standardebooks.org/blog/public-domain-day-2027",
+    "id": 2533145224262064686,
+    "title": "The frustrations of Show HN in the AI age",
+    "link": "https://timjansen.id/p/feed/post/21",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2027-01-01T15:09:29",
+    "date": "2027-01-01T15:42:20",
     "saved": false
   },
   {
-    "id": -1570750532810143099,
-    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-    "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "id": -1719928262583349565,
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "link": "https://news.ycombinator.com/item?id=51147014",
     "source": "Hacker News",
     "category": "ai",
-    "date": "2027-01-01T15:04:49",
+    "date": "2027-01-01T14:12:19",
     "saved": false
   },
   {
-    "id": 6310107366237627711,
+    "id": 3883997870492244392,
     "title": "Ask HN: What career will you switch to when AI replaces developers?",
     "link": "https://news.ycombinator.com/item?id=51146328",
     "source": "Hacker News",
@@ -36,7 +54,7 @@
     "saved": false
   },
   {
-    "id": -3887630183557946717,
+    "id": -2621216753659775987,
     "title": "localhost has automatic subdomains",
     "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
     "source": "Hacker News",
@@ -45,7 +63,7 @@
     "saved": false
   },
   {
-    "id": 1125379281074396387,
+    "id": 7529500017157291664,
     "title": "AI is coming up with math that even experts find strange",
     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
     "source": "TechCrunch",
@@ -54,7 +72,7 @@
     "saved": false
   },
   {
-    "id": -547111700769501442,
+    "id": -4536937291223556943,
     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
     "source": "TechCrunch",
@@ -63,7 +81,16 @@
     "saved": false
   },
   {
-    "id": 6949615456942311971,
+    "id": -3795558917426357543,
+    "title": "Turn your Mermaid architecture into claymotion",
+    "link": "https://suvirbhargav.github.io/claymaid/",
+    "source": "Hacker News",
+    "category": "ai",
+    "date": "2026-12-31T08:43:21",
+    "saved": false
+  },
+  {
+    "id": -1336294433549861428,
     "title": "Is Kalshi stacked against the little guy?",
     "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
     "source": "TechCrunch",
@@ -72,7 +99,7 @@
     "saved": false
   },
   {
-    "id": -5881536328403042279,
+    "id": -2205917035188346532,
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "source": "TechCrunch",
@@ -81,7 +108,7 @@
     "saved": false
   },
   {
-    "id": 1833997963215404015,
+    "id": -3953283064129812246,
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "source": "TechCrunch",
@@ -90,7 +117,7 @@
     "saved": false
   },
   {
-    "id": 7511663240363665222,
+    "id": -3101064414233271992,
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "source": "TechCrunch",
